@@ -94,3 +94,10 @@ This documentation provides a starting point for understanding and using the API
 For more information, please contact the development team or open an issue in the GitHub repository.
 
 **Happy Coding!** 💻🚀
+
+## Dependabot
+
+- **Configuración:** [`.github/dependabot.yml`](.github/dependabot.yml)
+- **Alerts / updates:** [Dependabot](https://github.com/daos209/Multi-Stock-Sync-Back/security/dependabot)
+
+Las actualizaciones y correcciones de seguridad se revisan en PRs; **no hay merge automático**.
